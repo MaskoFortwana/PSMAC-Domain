@@ -53,7 +53,7 @@ Configure for both PSMConnect and PSMAdminConnect users:
 - Require user's permission: ❌ **UNCHECKED** (Critical)
 - Level of control: Interact with the session
 
-**Sessions Tab**:
+**Sessions Tab** (PSMConnect only):
 - End a disconnected session: 1 minute
 - Active session limit: Never
 - Idle session limit: Never
